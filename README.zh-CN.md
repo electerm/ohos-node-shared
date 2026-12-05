@@ -10,8 +10,6 @@ GitHub Release，内含**真正的共享库**（`libnode-arm64.so` 对应 arm64-
 
 ---
 
-[Electerm 文档](https://docs.electerm.org)
-
 ## 为什么有这个项目 / 它的用途
 
 `electerm-harmony`（electerm 终端 / SSH 客户端的 OpenHarmony 移植版）在设备端运行一个
