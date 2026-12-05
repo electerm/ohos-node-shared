@@ -11,8 +11,6 @@ emulator) — **not** a PIE executable.
 
 ---
 
-[Electerm documentation](https://docs.electerm.org)
-
 ## Why this exists / What it is for
 
 `electerm-harmony` (the OpenHarmony port of the electerm terminal / SSH client)
